@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+pandas
+numpy
+scikit-learn
+joblib
+pymongo
+motor
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+reportlab
+python-dotenv
